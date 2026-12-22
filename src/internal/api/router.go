@@ -26,7 +26,6 @@ func NewRouter(repo *database.Repository, m modem.Modem, cfg *config.Config) chi
 	// Standard middleware.
 	r.Use(middleware.Logger)
 	r.Use(middleware.Recoverer)
-	r.Use(middleware.RealIP)
 
 	// CORS for dev mode.
 	if cfg.DevMode {
